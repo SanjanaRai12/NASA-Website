@@ -1,0 +1,331 @@
+/* Mission page layout */
+.mission-hero {
+    min-height: 390px;
+    padding: 95px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(90deg, rgba(3, 8, 20, .92), rgba(3, 8, 20, .26)), url("https://images.unsplash.com/photo-1517976487492-5750f3195933?w=1600") center/cover;
+}
+
+.mission-hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    margin: 20px 0;
+}
+
+.mission-hero h1 span,
+.mission-section h2 span,
+.timeline-section h2 span,
+.details-section h2 span,
+.recognition-section h2 span {
+    color: #65caff;
+}
+
+.mission-hero p:not(.tag) {
+    color: #c4ccdc;
+    max-width: 620px;
+}
+
+.mission-section,
+.details-section,
+.recognition-section {
+    padding: 72px 7%;
+}
+
+.mission-section h2,
+.timeline-section h2,
+.details-section h2,
+.recognition-section h2 {
+    font-size: clamp(30px, 4vw, 40px);
+    margin: 12px 0 28px;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.mission-card {
+    min-width: 0;
+    background: #111d32;
+    border: 1px solid #263b59;
+    overflow: hidden;
+    transition: transform .25s, border-color .25s;
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+    border-color: #65caff;
+}
+
+.mission-card img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.mission-info {
+    padding: 20px;
+}
+
+.mission-info span {
+    color: #65caff;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.mission-info h3 {
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.mission-info p {
+    color: #aab6ca;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.mission-info a {
+    display: inline-block;
+    color: #65caff;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.timeline-section {
+    padding: 72px 9%;
+    background: #101c31;
+}
+
+.timeline {
+    margin-top: 30px;
+    border-left: 2px solid #65caff;
+    padding-left: 26px;
+}
+
+.timeline div {
+    margin-bottom: 28px;
+}
+
+.timeline b {
+    color: #65caff;
+    font-size: 19px;
+}
+
+.timeline h3 {
+    margin: 6px 0;
+}
+
+.timeline p {
+    color: #aab6ca;
+    font-size: 13px;
+}
+
+.details-section {
+    background: #080e1b;
+}
+
+.details-intro,
+.recognition-intro {
+    max-width: 760px;
+    color: #aab6ca;
+    line-height: 1.8;
+}
+
+.mission-detail-grid,
+.recognition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.mission-detail,
+.recognition-card {
+    padding: 24px;
+    background: #111d32;
+    border: 1px solid #263b59;
+    scroll-margin-top: 24px;
+}
+
+.mission-detail h3,
+.recognition-card h3 {
+    color: #f2f6ff;
+    margin: 0 0 10px;
+}
+
+.mission-detail p,
+.recognition-card p {
+    color: #aab6ca;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.mission-detail a {
+    color: #65caff;
+}
+
+.recognition-card small {
+    color: #65caff;
+    letter-spacing: 1px;
+}
+
+.partners {
+    margin-top: 44px;
+}
+
+.partners h3 {
+    font-size: 24px;
+}
+
+.partner-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.partner-list span {
+    border: 1px solid #36506f;
+    color: #d9e7fb;
+    padding: 10px 14px;
+    font-size: 13px;
+}
+
+footer {
+    padding: 42px 8% 30px;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 32px;
+    margin: 0 0 12px;
+}
+
+footer p {
+    color: #aab6ca;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #65caff;
+}
+
+@media (max-width: 900px) {
+    .mission-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .mission-grid,
+    .mission-detail-grid,
+    .recognition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-hero {
+        min-height: 340px;
+        padding: 75px 7%;
+    }
+
+    .mission-card img {
+        height: 200px;
+    }
+
+    .mission-section,
+    .details-section,
+    .recognition-section {
+        padding: 52px 6%;
+    }
+
+    .timeline-section {
+        padding: 52px 7%;
+    }
+}
+
+.explore-hero {
+    padding: 65px 8%;
+    background: #101c31;
+}
+
+.explore-hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    margin: 12px 0;
+}
+
+.explore-hero p:not(.tag) {
+    color: #aab6ca;
+    max-width: 850px;
+    line-height: 1.85;
+}
+
+.explore-back {
+    display: inline-block;
+    color: #65caff;
+    margin-top: 18px;
+}
+
+.awards-intro {
+    color: #aab6ca;
+    max-width: 850px;
+    line-height: 1.8;
+}
+
+.awards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 26px 0;
+}
+
+.award-card {
+    padding: 23px;
+    background: #111d32;
+    border: 1px solid #263b59;
+}
+
+.award-card span {
+    color: #65caff;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.award-card h3 {
+    margin: 7px 0;
+}
+
+.award-card p {
+    color: #aab6ca;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.agency-heading {
+    margin-top: 34px;
+    font-size: 23px;
+}
+
+.agency-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.agency-list span {
+    border: 1px solid #36506f;
+    color: #d9e7fb;
+    padding: 10px 14px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .awards-grid {
+        grid-template-columns: 1fr;
+    }
+}
