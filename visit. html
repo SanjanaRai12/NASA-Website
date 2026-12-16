@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about space exploration and find trusted starting points for young explorers.">
+    <title>Visit & Learn | NASA Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="visit.css">
+</head>
+
+<body>
+    <header class="navbar"><a href="index.html" class="logo">NASA<span>.</span></a>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="missions.html">Missions</a><a
+                href="people.html">Astronauts</a><a href="gallery.html">Gallery</a><a href="visit.html"
+                class="active">Visit &amp; Learn</a></nav><a href="gallery.html" class="nav-btn">View Gallery ↗</a>
+    </header>
+    <main>
+        <section class="visit-hero">
+            <p class="tag">YOUR CURIOSITY STARTS HERE</p>
+            <h1>ASK BIG.<br><span>KEEP EXPLORING.</span></h1>
+            <p>Space is for everyone. Start with a question, follow the evidence and see where it takes you.</p><a
+                class="main-btn" href="#learn">Find your next question →</a>
+        </section>
+        <section class="learn-section" id="learn">
+            <p class="tag">A FIELD GUIDE FOR CURIOUS MINDS</p>
+            <h2>Choose a <span>launch point.</span></h2>
+            <div class="learn-grid">
+                <article><span class="number">01</span>
+                    <h3>Look back at Earth</h3>
+                    <p>Satellites measure clouds, oceans, ice and land. These observations help researchers understand
+                        how our planet changes.</p><a href="https://science.nasa.gov/earth/" target="_blank"
+                        rel="noopener noreferrer">Explore Earth science ↗</a>
+                </article>
+                <article><span class="number">02</span>
+                    <h3>Follow the Moon</h3>
+                    <p>Our nearest neighbor preserves clues about the early Solar System and offers a place to test new
+                        exploration technology.</p><a href="https://science.nasa.gov/moon/" target="_blank"
+                        rel="noopener noreferrer">Learn about the Moon ↗</a>
+                </article>
+                <article><span class="number">03</span>
+                    <h3>Search for life</h3>
+                    <p>Scientists study planets, moons and distant worlds to learn which conditions might support life.
+                    </p><a href="https://science.nasa.gov/astrobiology/" target="_blank"
+                        rel="noopener noreferrer">Discover astrobiology ↗</a>
+                </article>
+            </div>
+        </section>
+        <section class="faq-section">
+            <p class="tag">QUICK QUESTIONS</p>
+            <h2>Space, simply <span>explained.</span></h2>
+            <details>
+                <summary>How do astronauts live in microgravity?</summary>
+                <p>They float because their spacecraft and everything inside it are falling around Earth together. Crew
+                    members use handholds, restraints and special equipment for daily tasks.</p>
+            </details>
+            <details>
+                <summary>Why do we send robots before people?</summary>
+                <p>Robotic spacecraft can explore places that are far away or hazardous, gather measurements and help
+                    scientists choose what to investigate next.</p>
+            </details>
+            <details>
+                <summary>Can I see a launch from anywhere?</summary>
+                <p>Launch visibility depends on the launch site, mission path, weather and local viewing guidance.
+                    Always follow official event information and local safety rules.</p>
+            </details>
+        </section>
+        <section class="contact-section">
+            <div>
+                <p class="tag">A NOTE FROM THE CREATOR</p>
+                <h2>Have a question or idea?</h2>
+                <p>This is a student-built space exploration website. The contact box is a visual demo and does not send
+                    or store messages yet.</p>
+            </div>
+            <form
+                onsubmit="event.preventDefault(); document.getElementById('form-note').textContent='Thanks for trying the demo! This form is not connected to a message service yet.';">
+                <label for="visitor-name">Your name</label><input id="visitor-name" name="name" type="text"
+                    placeholder="e.g. Alex" required><label for="visitor-message">Your message</label><textarea
+                    id="visitor-message" name="message" rows="4" placeholder="What would you like to learn about?"
+                    required></textarea><button class="main-btn" type="submit">Preview message</button>
+                <p id="form-note" class="form-note" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <h2>NASA<span>.</span></h2>
+        <p>A student project inspired by NASA. Not an official NASA website.</p>
+        <p>© 2026 NASA Explorer | HTML &amp; CSS Project</p>
+    </footer>
+</body>
+
+</html>
