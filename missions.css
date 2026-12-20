@@ -324,8 +324,16 @@ footer a {
     font-size: 13px;
 }
 
+.awards-section {
+    padding: 72px 7%;
+}
+
 @media (max-width: 600px) {
     .awards-grid {
         grid-template-columns: 1fr;
+    }
+
+    .awards-section {
+        padding: 52px 6%;
     }
 }
